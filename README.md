@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there 👋 I'm Nolaux
+
+- 🔭 I’m currently working on: prototyping game mechanics, worldbuilding
+- 👀 I'm interested in: low-level optimisation, engine architecture, shader programming
+- 🌱 I’m currently learning: Unity, audio middleware (FMOD, Wwise, CRI ADX)
+- 📫 How to reach me: [nolaux@atelieralice.net](mailto:nolaux@atelieralice.net) or `atelieralice` on Discord
 
 <!--
 **atelieralice/atelieralice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
